@@ -1,0 +1,24 @@
+# Sample emails for testing
+# Format: one email per line
+# You can edit this file to add your own test emails
+
+Congratulations! You've won $1000 cash! Call 08712345678 now to claim your prize!
+Hi honey, don't forget to pick up milk on your way home. Love you!
+URGENT: Your account will be suspended. Click here to verify immediately!
+Meeting at 3pm in conference room B. Please bring the reports.
+FREE text alerts! Reply STOP to opt out. Charges may apply.
+Happy birthday! Hope you have a wonderful day!
+You have been selected for a special offer! Limited time only!
+Thanks for the great dinner last night. Looking forward to seeing you again soon!
+Click here for amazing discount! 90% off everything!
+Can you help me with the project tomorrow? I'm stuck on the calculations.
+Win big money now! Text WIN to 12345. Standard rates apply.
+The concert was amazing! You should have come with us.
+Your mobile phone bill is overdue. Pay now or service will be discontinued.
+Don't forget about mom's birthday next week. We need to plan something special.
+Fantastic deal! Buy one get one free. Act now!
+Got your message. I'll call you back after the meeting.
+You're a winner! Claim your prize by calling this number.
+The weather is perfect for a picnic this weekend. Want to join us?
+Hot singles in your area! Click to meet them now!
+Just arrived at the airport. Flight is delayed by 30 minutes.

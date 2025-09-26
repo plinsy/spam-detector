@@ -114,7 +114,34 @@ nltk.download('punkt')
 
 ## 💻 Utilisation
 
-### Démarrage Rapide
+### 🚀 Démarrage Rapide - Scripts Python
+
+#### Test Rapide d'un Email
+```bash
+cd src
+python spam_checker.py "Congratulations! You won $1000!"
+# Sortie: 🚨 SPAM (Confidence: 85.0%)
+```
+
+#### Mode Interactif
+```bash
+python email_tester.py --interactive
+# Interface interactive pour tester plusieurs emails
+```
+
+#### Test par Lot
+```bash
+python email_tester.py --file ../sample_emails.txt
+# Teste tous les emails du fichier
+```
+
+#### Démonstration Complète
+```bash
+python demo.py --all
+# Lance toutes les démonstrations
+```
+
+### 📓 Utilisation du Notebook
 
 1. **Lancer Jupyter Notebook**
 ```bash
@@ -128,11 +155,7 @@ notebooks/guides.ipynb
 
 3. **Exécuter les cellules séquentiellement**
 
-Le notebook est organisé en sections logiques que vous pouvez exécuter étape par étape.
-
-### Utilisation du Notebook
-
-Le notebook `guides.ipynb` contient un pipeline complet structuré comme suit :
+Le notebook contient le pipeline complet de machine learning :
 
 1. **Chargement des données** - Import et exploration initiale
 2. **Analyse exploratoire** - Statistiques et visualisations
@@ -141,7 +164,19 @@ Le notebook `guides.ipynb` contient un pipeline complet structuré comme suit :
 5. **Entraînement des modèles** - Test de différents algorithmes
 6. **Évaluation** - Métriques de performance et comparaisons
 7. **Optimisation** - Tuning des hyperparamètres
-8. **Prédictions** - Test sur de nouvelles données
+8. **Export des modèles** - Sauvegarde pour production
+
+### 🔧 Scripts Disponibles
+
+| Script | Description | Usage |
+|--------|-------------|-------|
+| `spam_checker.py` | Vérificateur simple en une commande | `python spam_checker.py "email text"` |
+| `email_tester.py` | Testeur avancé avec interface interactive | `python email_tester.py --interactive` |
+| `quick_test.py` | Démo rapide avec heuristiques | `python quick_test.py` |
+| `demo.py` | Démonstrations complètes | `python demo.py --all` |
+| `train_models.py` | Entraînement des modèles ML | `python train_models.py` |
+| `test_models.py` | Test avancé avec tous les modèles | `python test_models.py --interactive` |
+| `simple_detector.py` | Interface simple pour production | `from simple_detector import detect_spam` |
 
 ## 📁 Architecture du Projet
 
@@ -150,11 +185,62 @@ spam-detector/
 ├── 📁 notebooks/
 │   └── 📓 guides.ipynb          # Notebook principal avec le pipeline complet
 ├── 📁 data/
-│   └── 📄 spam.csv              # Dataset des messages (non inclus)
+│   └── 📄 spam.csv              # Dataset d'exemple pour tests
+├── 📁 src/                      # Scripts Python
+│   ├── 📄 spam_checker.py       # ⭐ Vérificateur simple (recommandé)
+│   ├── 📄 email_tester.py       # 🎮 Interface interactive complète
+│   ├── 📄 quick_test.py         # 🚀 Test rapide avec heuristiques
+│   ├── 📄 demo.py               # 📊 Démonstrations complètes
+│   ├── 📄 train_models.py       # 🤖 Entraînement des modèles ML
+│   ├── 📄 test_models.py        # 🧪 Test avancé multi-modèles
+│   ├── 📄 simple_detector.py    # 🔧 Interface simple pour production
+│   └── 📄 README.md             # Documentation des scripts
+├── 📁 models/                   # Modèles sauvegardés (généré après entraînement)
+│   ├── 📄 random_forest_model.pkl
+│   ├── 📄 naive_bayes_model.pkl
+│   ├── 📄 svm_model.pkl
+│   ├── 📄 logistic_regression_model.pkl
+│   ├── 📄 tfidf_vectorizer.pkl
+│   └── 📄 model_comparison.json
+├── 📄 sample_emails.txt         # Emails d'exemple pour tests
 ├── 📄 requirements.txt          # Dépendances Python
-├── 📄 README.md                 # Documentation (ce fichier)
-├── 📄 .gitignore               # Fichiers à ignorer par Git
-└── 📁 models/                   # Modèles sauvegardés (généré)
+├── 📄 README.md                 # Documentation principale
+└── 📄 .gitignore               # Fichiers à ignorer par Git
+```
+
+## 🎯 Exemples d'Utilisation Rapide
+
+### Test Simple d'un Email
+```python
+# Option 1: Script en ligne de commande
+python src/spam_checker.py "FREE iPhone! Click now!"
+# Résultat: 🚨 SPAM (Confidence: 85.0%)
+
+# Option 2: Script Python
+from src.simple_detector import detect_spam
+is_spam = detect_spam("Your email text here")
+print(f"Is spam: {is_spam}")
+```
+
+### Interface Interactive
+```python
+# Lancer l'interface interactive
+python src/email_tester.py --interactive
+
+# Commandes disponibles:
+# - Saisir du texte pour test
+# - 'examples' - voir des exemples
+# - 'history' - voir l'historique
+# - 'stats' - voir les statistiques
+# - 'quit' - quitter
+```
+
+### Test par Lot
+```python
+# Créer un fichier avec des emails (un par ligne)
+python src/email_tester.py --file emails.txt
+
+# Résultats sauvegardés automatiquement
 ```
 
 ## 🔬 Pipeline de Machine Learning

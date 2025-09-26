@@ -1,0 +1,60 @@
+{
+  "timestamp": "20250926_141823",
+  "models": {
+    "naive_bayes": {
+      "name": "Naive Bayes",
+      "accuracy": 0.8181818181818182,
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1_score": 0.8,
+      "cv_mean": 0.9527777777777778,
+      "cv_std": 0.05800170282728085,
+      "auc": 0.9666666666666667
+    },
+    "svm": {
+      "name": "Support Vector Machine",
+      "accuracy": 0.8181818181818182,
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1_score": 0.8,
+      "cv_mean": 0.9527777777777778,
+      "cv_std": 0.05800170282728085,
+      "auc": 0.9333333333333333
+    },
+    "random_forest": {
+      "name": "Random Forest",
+      "accuracy": 0.7272727272727273,
+      "precision": 0.6666666666666666,
+      "recall": 0.8,
+      "f1_score": 0.7272727272727273,
+      "cv_mean": 0.8805555555555555,
+      "cv_std": 0.1540602735984672,
+      "auc": 0.8333333333333334
+    },
+    "logistic_regression": {
+      "name": "Logistic Regression",
+      "accuracy": 0.7272727272727273,
+      "precision": 0.6666666666666666,
+      "recall": 0.8,
+      "f1_score": 0.7272727272727273,
+      "cv_mean": 0.8527777777777779,
+      "cv_std": 0.18417316060278638,
+      "auc": 0.9333333333333333
+    }
+  },
+  "best_model": {
+    "model_key": "naive_bayes",
+    "name": "Naive Bayes",
+    "f1_score": 0.8,
+    "accuracy": 0.8181818181818182
+  },
+  "vectorizer_config": {
+    "max_features": 5000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "stop_words": "english",
+    "lowercase": true
+  }
+}
